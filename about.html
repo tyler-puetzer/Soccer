@@ -15,7 +15,6 @@
   <style>
     .development-page { min-height: 72vh; display: grid; place-items: center; padding: 100px 24px; background: var(--bg, #f5f6f8); }
     .development-card { width: min(720px, 100%); padding: clamp(32px, 7vw, 64px); background: #fff; border: 1px solid rgba(30, 45, 70, .12); border-radius: 18px; box-shadow: 0 24px 70px rgba(20, 35, 60, .08); text-align: center; }
-    .development-icon { width: 76px; height: 76px; display: grid; place-items: center; margin: 0 auto 28px; border-radius: 22px; background: #edf2f8; color: #24466f; font-size: 34px; }
     .development-label { margin: 0 0 16px; color: #54708f; font: 700 12px/1.5 'JetBrains Mono', monospace; letter-spacing: .16em; text-transform: uppercase; }
     .development-card h1 { margin: 0; color: #14243a; font: 400 clamp(42px, 8vw, 68px)/.98 Anton, sans-serif; letter-spacing: .015em; }
     .development-card h1 span { display: block; color: #54708f; }
@@ -25,7 +24,7 @@
     .development-progress span:first-child, .development-progress span:nth-child(2) { background: #54708f; }
     .development-note { margin: 12px 0 0; color: #8a98a9; font: 500 10px/1.5 'JetBrains Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
     .development-actions { margin-top: 34px; }
-    @media (prefers-color-scheme: dark) { .development-page { background: #101827; } .development-card { background: #172338; border-color: rgba(255,255,255,.1); } .development-card h1 { color: #f1f5f9; } .development-copy { color: #b7c3d2; } .development-note { color: #91a1b5; } .development-icon { background: #253b59; color: #d9e7f7; } }
+    @media (prefers-color-scheme: dark) { .development-page { background: #101827; } .development-card { background: #172338; border-color: rgba(255,255,255,.1); } .development-card h1 { color: #f1f5f9; } .development-copy { color: #b7c3d2; } .development-note { color: #91a1b5; } }
   </style>
 </head>
 <body>
@@ -49,7 +48,6 @@
 
   <main class="development-page">
     <section class="development-card">
-      <div class="development-icon" aria-hidden="true">✳</div>
       <p class="development-label">A work in progress</p>
       <h1>UNDER <span>DEVELOPMENT.</span></h1>
       <p class="development-copy">I'm making a few updates to this part of my website. There's more to come, so check back soon.</p>
